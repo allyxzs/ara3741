@@ -1,0 +1,10 @@
+name: ara3741
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Birthdays & Anniversaries Date Offset Calculator — adds days across anniversary years from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks (ARA 3741, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3741:
+    main: src/main.cr
