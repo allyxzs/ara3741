@@ -1,0 +1,33 @@
+{
+ "n": 3741,
+ "name": "Birthdays & Anniversaries Date Offset Calculator",
+ "function": "adds days across anniversary years from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks",
+ "palette": "#f472b6",
+ "layout": "ledger",
+ "port": 37410,
+ "defaults": [
+  15.0,
+  730.0,
+  365.0,
+  24.0
+ ],
+ "result": [
+  15.0,
+  2.0,
+  17520.0,
+  104.29
+ ],
+ "inputs": [
+  "Start day-of-year (fixed demo: 15 = Jan 15)",
+  "Days to add",
+  "Year length (365 or 366)",
+  "Hours per day"
+ ],
+ "outputs": [
+  "End day-of-year",
+  "Year boundaries crossed",
+  "Total hours added",
+  "Weeks added"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"64\" width=\"72\" height=\"38\" rx=\"6\" fill=\"#f472b6\"/><path d=\"M24 64 #f472b634 54 44 74 54 64 #f472b664 54 74 74 84 64 #f472b690 58 94 60 96 64\" fill=\"#fff3c4\"/><path d=\"M44 52 V38 M60 52 V38 M76 52 V38\" stroke=\"#f472b6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"30\" r=\"6\" fill=\"#fff3c4\"/><circle cx=\"60\" cy=\"30\" r=\"6\" fill=\"#fff3c4\"/><circle cx=\"76\" cy=\"30\" r=\"6\" fill=\"#fff3c4\"/></svg>"
+}
